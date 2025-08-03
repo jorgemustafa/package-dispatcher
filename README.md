@@ -2,6 +2,8 @@
 
 Flask web application for automated package classification based on dimensions and mass.
 
+<img width="1515" height="866" alt="image" src="https://github.com/user-attachments/assets/afa89b83-f585-4094-ba4d-1bce44b0a070" />
+
 ## Classification Logic
 
 Packages are sorted into three stacks:
