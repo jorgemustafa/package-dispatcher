@@ -1,0 +1,16 @@
+[project]
+name = "package-dispatcher"
+version = "0.1.0"
+description = "Helper for robotic arms that will dispatch the packages to the correct stack according to their volume and mass"
+requires-python = ">=3.11"
+dependencies = [
+    "email-validator>=2.2.0",
+    "flask>=3.1.1",
+    "flask-sqlalchemy>=3.1.1",
+    "gunicorn>=23.0.0",
+    "pandas>=2.3.1",
+    "psycopg2-binary>=2.9.10",
+    "pytest>=8.4.1",
+    "sqlalchemy>=2.0.42",
+    "werkzeug>=3.1.3",
+]
